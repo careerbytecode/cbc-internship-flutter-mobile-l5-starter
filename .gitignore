@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.dart_tool/
+data/
+my_set.txt
